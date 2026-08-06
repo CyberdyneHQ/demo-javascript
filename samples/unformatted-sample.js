@@ -23,3 +23,5 @@ class Sample{
 }
 
 module.exports={add,greet,Sample,evens}
+
+function   mul(a,b){return a*b}
